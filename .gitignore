@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dataset directories - DO NOT COMMIT IMAGES
+clear_cityscapes_resized/
+daylight/heavy/
+daylight/light/
+daylight/medium/
+night/heavy/
+night/light/
+night/medium/
+bbox_visualization_samples/
+bbox_visualization_samples_daylight_heavy/
+bbox_visualization_samples_daylight_light/
+bbox_visualization_samples_daylight_medium/
+bbox_visualization_samples_night_heavy/
+bbox_visualization_samples_night_light/
+bbox_visualization_samples_night_medium/
+rainstreakdb/
+
+# Keep label files and metadata
+!daylight/labels/
+!daylight/metadata.csv
+!night/labels/
+!night/metadata.csv
+
+# OS
+.DS_Store
+Thumbs.db

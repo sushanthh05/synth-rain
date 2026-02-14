@@ -1,0 +1,7 @@
+person
+car
+bicycle
+motorcycle
+traffic sign
+traffic light
+rider
